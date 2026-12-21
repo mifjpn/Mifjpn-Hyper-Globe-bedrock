@@ -1,0 +1,30 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "game.player.attack.nodamage": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_hyper/hyper_swing_1",
+          "volume": 0.72,
+          "pitch": 1.0
+        },
+        {
+          "name": "sounds/mifjpn_hyper/hyper_swing_2",
+          "volume": 0.72,
+          "pitch": 1.04
+        }
+      ]
+    },
+    "armor.equip_leather": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_hyper/hyper_guard",
+          "volume": 0.75,
+          "pitch": 1.0
+        }
+      ]
+    }
+  }
+}

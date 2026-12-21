@@ -1,0 +1,143 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.humanoid.bow_and_arrow": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "q.target_x_rotation - 91.5 + math.sin(q.life_time * 620.0) * 0.55 - this",
+            "q.target_y_rotation - 5.5 - this",
+            "math.cos(q.life_time * 540.0) * 0.45"
+          ]
+        },
+        "leftarm": {
+          "rotation": [
+            "q.target_x_rotation - 90.0 - this",
+            "q.target_y_rotation + 27.5 - this",
+            "0.0"
+          ]
+        }
+      }
+    },
+    "animation.humanoid.brandish_spear": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "this * -0.5 - 162.0 - 22.5 * variable.charge_amount + math.sin(q.life_time * 320.0) * 1.4",
+            "-this - 8.0 * variable.charge_amount",
+            "math.cos(q.life_time * 260.0) * 1.2"
+          ]
+        },
+        "leftarm": {
+          "rotation": [
+            "this * 0.6 - 24.0 * variable.charge_amount",
+            "12.0 * variable.charge_amount",
+            "-14.0 * variable.charge_amount"
+          ]
+        }
+      }
+    },
+    "animation.player.shield_block_main_hand": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "-26.0 + math.sin(q.life_time * 140.0) * 1.2",
+            "-32.0",
+            "-10.0"
+          ]
+        },
+        "rightitem": {
+          "position": [
+            -1.0,
+            -3.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -60.0,
+            -45.0
+          ]
+        }
+      }
+    },
+    "animation.player.shield_block_off_hand": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "rotation": [
+            "-26.0 + math.sin(q.life_time * 140.0) * 1.2",
+            "32.0",
+            "10.0"
+          ]
+        },
+        "leftitem": {
+          "position": [
+            1.0,
+            -3.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            60.0,
+            45.0
+          ]
+        }
+      }
+    },
+    "animation.humanoid.sneaking": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            "0.5 - this",
+            "0.0",
+            "0.0"
+          ],
+          "position": [
+            0.0,
+            -1.35,
+            0.0
+          ]
+        },
+        "head": {
+          "position": [
+            0.0,
+            -1.15,
+            -0.35
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "-5.7 + math.sin(q.life_time * 110.0) * 1.2",
+            "0.0",
+            "4.0"
+          ]
+        },
+        "leftarm": {
+          "rotation": [
+            "-5.7 - math.sin(q.life_time * 110.0) * 1.2",
+            "0.0",
+            "-4.0"
+          ]
+        },
+        "rightleg": {
+          "position": [
+            0.0,
+            -0.1,
+            3.8
+          ]
+        },
+        "leftleg": {
+          "position": [
+            0.0,
+            -0.1,
+            3.8
+          ]
+        }
+      }
+    }
+  }
+}

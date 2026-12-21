@@ -1,0 +1,109 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.player.first_person.swap_item": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "0.0",
+            "-11.5 * (1.0 - variable.player_arm_height)",
+            "-2.2 * (1.0 - variable.player_arm_height)"
+          ],
+          "rotation": [
+            "24.0 * (1.0 - variable.player_arm_height)",
+            "0.0",
+            "-12.0 * (1.0 - variable.player_arm_height)"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.shield_block": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "-3.6 + math.sin(q.life_time * 120.0) * 0.14",
+            "1.4 + math.cos(q.life_time * 150.0) * 0.16",
+            "-2.4"
+          ],
+          "rotation": [
+            "-18.0",
+            "52.0",
+            "-8.0"
+          ]
+        },
+        "leftarm": {
+          "position": [
+            "3.6 - math.sin(q.life_time * 120.0) * 0.14",
+            "1.4 + math.cos(q.life_time * 150.0) * 0.16",
+            "-2.4"
+          ],
+          "rotation": [
+            "-18.0",
+            "-52.0",
+            "8.0"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.map_hold": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "position": [
+            "-16.25 + math.sin(q.life_time * 110.0) * 0.16",
+            "-10.75 - variable.map_angle * 8.0 + (q.is_sneaking ? -1.2 : 0.0) - math.abs(math.cos(q.walk_distance * 180.0)) * q.modified_move_speed * 0.75",
+            "9.0 - variable.map_angle * 8.0"
+          ],
+          "rotation": [
+            "40.0",
+            "-20.0",
+            "-155.0"
+          ]
+        },
+        "rightarm": {
+          "position": [
+            "16.25 - math.sin(q.life_time * 110.0) * 0.16",
+            "-10.75 - variable.map_angle * 8.0 + (q.is_sneaking ? -1.2 : 0.0) - math.abs(math.cos(q.walk_distance * 180.0)) * q.modified_move_speed * 0.75",
+            "9.0 - variable.map_angle * 8.0"
+          ],
+          "rotation": [
+            "40.0",
+            "20.0",
+            "155.0"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.crossbow_hold": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "-3.2",
+            "-1.2 + math.sin(q.life_time * 130.0) * 0.12",
+            "-2.5"
+          ],
+          "rotation": [
+            "-6.0",
+            "-18.0",
+            "6.0"
+          ]
+        },
+        "leftarm": {
+          "position": [
+            "2.6",
+            "-3.0 + math.sin(q.life_time * 130.0) * 0.12",
+            "-4.5"
+          ],
+          "rotation": [
+            "18.0",
+            "38.0",
+            "-22.0"
+          ]
+        }
+      }
+    }
+  }
+}
